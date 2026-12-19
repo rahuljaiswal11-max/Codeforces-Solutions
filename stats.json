@@ -1,11 +1,11 @@
 {
-  "totalSolved": 4,
+  "totalSolved": 5,
   "currentStreak": 1,
   "maxStreak": 1,
-  "lastSyncDate": "2026-12-16",
+  "lastSyncDate": "2026-12-19",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 3,
+    "easy": 4,
     "medium": 1,
     "hard": 0,
     "basic": 0
@@ -14,15 +14,17 @@
     "LeetCode_Running_Sum_of_1d_Array": true,
     "LeetCode_Last_Stone_Weight": true,
     "LeetCode_Reverse_Integer": true,
-    "LeetCode_Contains_Duplicate": true
+    "LeetCode_Contains_Duplicate": true,
+    "LeetCode_Linked_List_Cycle": true
   },
   "activityHistory": {
     "2026-09-16": 1,
     "2026-09-20": 1,
     "2026-12-07": 1,
-    "2026-12-16": 1
+    "2026-12-16": 1,
+    "2026-12-19": 1
   },
   "todayProblems": [
-    "Contains Duplicate"
+    "Linked List Cycle"
   ]
 }
