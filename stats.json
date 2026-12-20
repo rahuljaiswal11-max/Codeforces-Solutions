@@ -1,11 +1,11 @@
 {
-  "totalSolved": 5,
-  "currentStreak": 1,
-  "maxStreak": 1,
-  "lastSyncDate": "2026-12-19",
+  "totalSolved": 6,
+  "currentStreak": 2,
+  "maxStreak": 2,
+  "lastSyncDate": "2026-12-20",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 4,
+    "easy": 5,
     "medium": 1,
     "hard": 0,
     "basic": 0
@@ -15,16 +15,18 @@
     "LeetCode_Last_Stone_Weight": true,
     "LeetCode_Reverse_Integer": true,
     "LeetCode_Contains_Duplicate": true,
-    "LeetCode_Linked_List_Cycle": true
+    "LeetCode_Linked_List_Cycle": true,
+    "LeetCode_Maximum_Depth_of_Binary_Tree": true
   },
   "activityHistory": {
     "2026-09-16": 1,
     "2026-09-20": 1,
     "2026-12-07": 1,
     "2026-12-16": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
   "todayProblems": [
-    "Linked List Cycle"
+    "Maximum Depth of Binary Tree"
   ]
 }
