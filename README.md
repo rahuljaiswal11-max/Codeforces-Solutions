@@ -14,3 +14,4 @@
 | 12 | [Defanging an IP Address](./LeetCode/Easy/Defanging%20an%20IP%20Address) | [LeetCode](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | 22 Dec 2026 | 10:27 pm |
 | 13 | [Convert the Temperature](./LeetCode/Easy/Convert%20the%20Temperature) | [LeetCode](https://leetcode.com/problems/convert-the-temperature/) | Easy | 22 Dec 2026 | 10:29 pm |
 | 14 | [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20A's%20Appears%20Before%20All%20B's) | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | 22 Dec 2026 | 10:31 pm |
+| 15 | [Add Two Integers](./LeetCode/Easy/Add%20Two%20Integers) | [LeetCode](https://leetcode.com/problems/add-two-integers/) | Easy | 22 Dec 2026 | 10:33 pm |
