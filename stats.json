@@ -1,12 +1,12 @@
 {
-  "totalSolved": 15,
-  "currentStreak": 4,
-  "maxStreak": 4,
-  "lastSyncDate": "2026-12-22",
-  "todayCount": 5,
+  "totalSolved": 16,
+  "currentStreak": 5,
+  "maxStreak": 5,
+  "lastSyncDate": "2026-12-23",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 12,
-    "medium": 2,
+    "medium": 3,
     "hard": 1,
     "basic": 0
   },
@@ -25,7 +25,8 @@
     "LeetCode_Defanging_an_IP_Address": true,
     "LeetCode_Convert_the_Temperature": true,
     "LeetCode_Check_if_All_A's_Appears_Before_All_B's": true,
-    "LeetCode_Add_Two_Integers": true
+    "LeetCode_Add_Two_Integers": true,
+    "LeetCode_Product_of_Array_Except_Self": true
   },
   "activityHistory": {
     "2026-09-16": 1,
@@ -35,13 +36,10 @@
     "2026-12-19": 1,
     "2026-12-20": 3,
     "2026-12-21": 2,
-    "2026-12-22": 5
+    "2026-12-22": 5,
+    "2026-12-23": 1
   },
   "todayProblems": [
-    "Check If Two String Arrays are Equivalent",
-    "Defanging an IP Address",
-    "Convert the Temperature",
-    "Check if All A's Appears Before All B's",
-    "Add Two Integers"
+    "Product of Array Except Self"
   ]
 }
