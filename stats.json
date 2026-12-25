@@ -1,12 +1,12 @@
 {
-  "totalSolved": 18,
+  "totalSolved": 19,
   "currentStreak": 1,
   "maxStreak": 5,
   "lastSyncDate": "2026-12-25",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 13,
-    "medium": 3,
+    "medium": 4,
     "hard": 1,
     "basic": 1
   },
@@ -28,7 +28,8 @@
     "LeetCode_Add_Two_Integers": true,
     "LeetCode_Product_of_Array_Except_Self": true,
     "LeetCode_Valid_Palindrome": true,
-    "Codeforces_231A_-_Team": true
+    "Codeforces_231A_-_Team": true,
+    "LeetCode_3Sum": true
   },
   "activityHistory": {
     "2026-09-16": 1,
@@ -40,9 +41,10 @@
     "2026-12-21": 2,
     "2026-12-22": 5,
     "2026-12-23": 2,
-    "2026-12-25": 1
+    "2026-12-25": 2
   },
   "todayProblems": [
-    "231A - Team"
+    "231A - Team",
+    "3Sum"
   ]
 }
