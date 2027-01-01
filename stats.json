@@ -1,12 +1,12 @@
 {
-  "totalSolved": 25,
-  "currentStreak": 1,
+  "totalSolved": 26,
+  "currentStreak": 2,
   "maxStreak": 5,
-  "lastSyncDate": "2026-12-31",
-  "todayCount": 2,
+  "lastSyncDate": "2027-01-01",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 14,
-    "medium": 8,
+    "medium": 9,
     "hard": 2,
     "basic": 1
   },
@@ -35,7 +35,8 @@
     "LeetCode_Minimum_Window_Substring": true,
     "LeetCode_Majority_Element": true,
     "LeetCode_Subarray_Sum_Equals_K": true,
-    "LeetCode_Minimum_Size_Subarray_Sum": true
+    "LeetCode_Minimum_Size_Subarray_Sum": true,
+    "LeetCode_Count_Number_of_Nice_Subarrays": true
   },
   "activityHistory": {
     "2026-09-16": 1,
@@ -51,10 +52,10 @@
     "2026-12-26": 2,
     "2026-12-28": 1,
     "2026-12-29": 1,
-    "2026-12-31": 2
+    "2026-12-31": 2,
+    "2027-01-01": 1
   },
   "todayProblems": [
-    "Subarray Sum Equals K",
-    "Minimum Size Subarray Sum"
+    "Count Number of Nice Subarrays"
   ]
 }
